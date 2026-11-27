@@ -66,7 +66,11 @@ This is a prototype. Commercial feasibility, user adoption, financial projection
 - Conduct usability testing and evaluate financial feasibility.
 
 ## 10. Repository
+## 11. Prototype Demo Video
 
+Watch the Khet2Value AI prototype demonstration here:
+
+**Demo video:** https://drive.google.com/drive/folders/1qEDbHFjlrJD1k4WE_O7d3sfuYWzjJXHQ
 Source code and project files are available in this GitHub repository.
 
 **Project:** Khet2Value AI  
