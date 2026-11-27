@@ -47,7 +47,13 @@ Click **"Start Kannada 500 kg Demo"** on the Overview page (or **"Load 500 kg Ri
 - Open the **500 kg Dry Rice Straw** (`K2V-DEMO-500RS`, Mandya, Karnataka) Waste Passport.
 - View a pre-loaded Kannada voice/text Q&A in Mitra AI.
 - Compare 3 conditional pathways and adjust illustrative financial assumptions in **Profit Lab**.
+## Live Prototype
 
+**Try Khet2Value AI here:** [Open Live Website]https://khet2-value-ai-avishkaar-2.vercel.app/
+
+## Demo Video
+
+See the prototype demonstration in [Project Documentation](PROJECT_DOCUMENTATION.md).
 ## Limitations & Responsible AI Safeguards
 - **No Lab Proof from Photos**: Visual observations and material characteristics are explicitly marked as preliminary hypotheses, never proof of chemical composition, moisture %, or safety.
 - **No Guaranteed Earnings**: Profit Lab figures default to editable illustrative assumptions.
