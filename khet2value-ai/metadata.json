@@ -1,0 +1,10 @@
+{
+  "name": "Khet2Value AI",
+  "description": "Rural agricultural waste intelligence platform with regional-language voice companion (Mitra AI), AI Waste Passport, Value Pathway Engine, Profit Lab, and Village Value Exchange.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
